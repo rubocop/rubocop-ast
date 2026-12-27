@@ -1803,7 +1803,7 @@ module RuboCop
           when ::Prism::ConstantReadNode
             n(:const, [nil, value.name], Constant.new(nil, range, range))
           else
-            n(:lvar, [value.name], Variable.new(range))
+            n(:lvar, [key.unescaped.to_sym], Variable.new(range))
           end
 
         pair_keyword(key.unescaped, r(key.location), implicit)
