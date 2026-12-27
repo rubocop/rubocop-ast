@@ -1,0 +1,1 @@
+* [#435](https://github.com/rubocop/rubocop-ast/pull/435): Fix the `prism` parser engine reporting valid code as a syntax error when the implicit block parameter `it` is passed with the hash shorthand, like `foo { bar(it:) }`. ([@vikashagarwal][])
